@@ -1,5 +1,8 @@
 Marionette Hardware
 ==================
+*"Ford: Um...let's push this button here!
+[Pushes button]
+[Screen displays "Do not press this button again"]"-Hitchhiker's Guide to the Galaxy*
 
 # Serial over USB
 
