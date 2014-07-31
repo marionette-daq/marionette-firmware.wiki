@@ -7,7 +7,7 @@ Marionette Interaction
 
 ## Issuing Fetch Commands
 
-Fetch commands are issued through the serial terminal. Each command is terminated by the enter key (or a LF character when issuing automated commands).
+Fetch commands are issued through the serial terminal. Each command is terminated by the enter key (or a CR character when issuing automated commands).
 
 Fetch messages are issued back to the user through the Marionette shell. 
 
