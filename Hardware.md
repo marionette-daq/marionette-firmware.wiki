@@ -13,7 +13,7 @@ There is a signed driver in the source repository [Marionette Windows Driver](ht
 
 # Development system
 
-The firmware has been developed primarily on a [Waveshare](http://www.wvshare.com/) Core407I development system. There is some support available for the [STDiscovery](www.st.com) F407 development board as well. 
+The firmware has been developed primarily on a [Waveshare](http://www.wvshare.com/) Core407I development system. There is some support available for the [STDiscovery](http://www.st.com) F407 development board as well. 
 
 ## Programming
 
