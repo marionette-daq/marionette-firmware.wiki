@@ -3,7 +3,32 @@ Fetch Commands
 
 *“An Artificially Intelligent System would be much taller." - Anonymous Product Developer*
 
+# Constructing a Command
+
+Commands are read from left to right. In this direction they also read from general to specific. In the example:
+
+```
+gpio:clear:porth:pin2
+```
+
+The most general part of the command is the **gpio**. 
+
+If we think about a command as a sentence, **gpio** would be the object and the rest of the sentence would be a story about the **gpio**.
+
+We can also think about constructing commands as traversing a hierarchy from general to specific. For instance from a prompt we have these
+choices:
+
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_cmd.png)
+
+Picking the **GPIO** choice opens up all the choices for **GPIO** type commands.
+
+![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio.png)
+
+We can build a command to CONFIGURE PORTB PIN3 as an OUTPUT with a PULLUP by traversing
+increasingly specific commands...until we can go no farther.
+
+![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio_example.png)
+
 
 # Administrative 
 
