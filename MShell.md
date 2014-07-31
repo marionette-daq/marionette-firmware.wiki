@@ -18,7 +18,7 @@ In general the Marionette Serial terminal is found as a /dev/ttyACMx where x={0.
 
 ### Automated
 
-In the source tree there are some Python scripts for testing which also demonstrate one method of automated interaction. Please see [Python Demo](https://github.com/kwilsonpdx/marionette/blob/master/test/devtest/DUT-demo.py)
+In the source tree there are some Python scripts for testing which also demonstrate one method of automated interaction. For an example, please see [Python Demo](https://github.com/kwilsonpdx/marionette/blob/master/test/devtest/DUT-demo.py).
 
 ## Fetch commands are the default 
 
@@ -28,21 +28,21 @@ Unless a command begins with a '+', it is assumed to be a [Fetch](FetchInteracti
 
 In order to separate the shell commands from the Fetch language commands, all shell commands begin with a '+'. To see a list of all the commands from a prompt type:
 
-'''
+```
 +help
-'''
+```
 
 For example, to turn off the prompt type:
 
-'''
+```
 +noprompt
-'''
+```
 
 To turn the prompt back on type:
 
-'''
+```
 +prompt
-'''
+```
 
 ## No echo of characters by default
 
