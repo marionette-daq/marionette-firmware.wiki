@@ -24,27 +24,42 @@ Picking the **GPIO** choice opens up all the choices for **GPIO** type commands.
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio.png)
 
-We can build a command to CONFIGURE PORTB PIN3 as an OUTPUT with a PULLUP by traversing
+We can build a command to **configure portb pin3** as an *output* with a *pullup* by traversing
 increasingly specific commands...until we can go no farther.
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio_example.png)
 
-
-# Administrative 
+# Administrative Commands
 
 ## resetpins
 
+* Reset the state of the pins to defaults.
+
 ## help
 
+* Print help about the commands available.
+
 ## version
+
+* Print the version of the firmware installed.
 
 # GPIO - General Purpose Input Output Pins
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio.png)
 
+Please see example above.
+
 # ADC - Analog to Digitial Conversion
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc.png)
+
+## Example vref_mv
+
+![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_vref.png)
+
+## Example profile
+
+![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_profile.png)
 
 # DAC - Digital to Analog Conversion
 
