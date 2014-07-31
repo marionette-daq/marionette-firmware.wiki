@@ -1,6 +1,8 @@
 Marionette Shell
 ================
 
+*"Would you call a plumber to plumb your plum tree?" - Proposed Turing Test Question*
+
 ## Introduction to the Marionette shell
 
 The Marionette Shell is used to interact with the system. This can be done interactively or by an automated method.
