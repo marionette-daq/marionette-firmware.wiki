@@ -1,4 +1,3 @@
-
 Marionette Hardware
 ==================
 
@@ -18,5 +17,5 @@ The firmware has been developed primarily on a [Waveshare](http://www.wvshare.co
 
 ## Programming
 
-Currently a device is programmed with the Marionette firmware through the SWD pins on the STM32F407 device. For details on building a firmware image and programming a device please see the development repository at [Marionette Github Repository](github.com/kwilsonpdx/marionette)
+Currently a device is programmed with the Marionette firmware through the SWD pins on the STM32F407 device. For details on building a firmware image and programming a device please see the development repository at [Marionette Github Repository](https://github.com/kwilsonpdx/marionette)
 
