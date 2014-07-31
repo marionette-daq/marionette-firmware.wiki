@@ -3,7 +3,7 @@ Fetch Commands
 
 *“An Artificially Intelligent System would be much taller." - Anonymous Product Developer*
 
-# Constructing a Command
+## Constructing a Command
 
 Commands are read from left to right. In this direction they also read from general to specific. In the example:
 
@@ -29,47 +29,119 @@ increasingly specific commands...until we can go no farther.
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio_example.png)
 
-# Administrative Commands
+## Administrative Commands
 
-## resetpins
+### resetpins
 
 * Reset the state of the pins to defaults.
 
-## help
+### help
 
 * Print help about the commands available.
 
-## version
+### version
 
 * Print the version of the firmware installed.
 
-# GPIO - General Purpose Input Output Pins
+## GPIO - General Purpose Input Output Pins
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio.png)
 
-Please see example above.
+Usage, please see example above.
 
-# ADC - Analog to Digitial Conversion
+### get
+
+Get the current value of the pin {0,1} from the input buffer.
+
+### set
+
+Set the value of the pin {0,1}. This will write the output buffer to HIGH (0b1).
+
+### clear
+
+Clear the output buffer -- That is a LOW (0b0) will be written to the output buffer.
+
+### configure
+
+Configure the buffer. Output, input and gain settings.
+
+## ADC - Analog to Digital Conversion
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc.png)
 
-## Example vref_mv
+### conf_adc1
+
+Configure the ADC1 peripheral.
+
+### start
+
+Start a conversion. (see oneshot and continuous)
+
+### stop
+
+Stop a conversion. (see oneshot and continuous)
+
+### profile
+
+Set a profile for the peripheral. Profiles include:
+
+* default: One pin sampled (ADC1 IN13)
+* demo: One pin sampled (ADC1 IN13) and the Internal Temperature Value
+* PA: *TBD*
+* PB: *TBD*
+
+Profiles simplify configuration of complex peripherals like the ADC. It also helps to consistently configure a base setting.
+
+Profiles contain information for:
+
+* Reference Voltage (on Vref+ pin) relative to VSS.
+* Input Pin(s) for conversion. 
+* Analog mode for conversion pins.
+* Scan settings for multiple pins and DMA modes.
+* Data output format after conversion.
+  * For instance: Data may be delivered in raw or converted forms
+
+*The idea of profiles is still under active development Thu 31 July 2014 16:35:48 (PDT).*
+
+### oneshot
+
+Complete one conversion of input pin(s) and return the result.
+
+### continuous
+
+Begin a new conversion as soon as previous conversion has completed and the output has been delivered to the serial connection.
+
+### reset
+
+Reset the ADC to the default profile.
+
+### default, demo, PA, PB
+
+Available profiles to be documented ... Thu 31 July 2014 16:38:12 (PDT)
+
+### (mv)
+
+mV - Value in millivolts of Vref+. This is set by external circuitry and used to convert raw values to voltages.
+
+### Example vref_mv
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_vref.png)
 
-## Example profile
+### Example profile
 
 ![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_profile.png)
 
-# DAC - Digital to Analog Conversion
+## DAC - Digital to Analog Conversion
 
+* Not yet available Thu 31 July 2014 16:40:49 (PDT)
 
-# SPI - Serial Peripheral Interface
+## SPI - Serial Peripheral Interface
 
+* Not yet available Thu 31 July 2014 16:40:49 (PDT)
 
-# I2C
+## I2C
 
-
+* Not yet available Thu 31 July 2014 16:40:49 (PDT)
 
 
 [Back To Top](./Home)
