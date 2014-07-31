@@ -1,4 +1,4 @@
-* [[Marionette]]
+* [[Home]]
 * [[Introduction]]
 * [[Hardware]]
 * [[MShell]]
