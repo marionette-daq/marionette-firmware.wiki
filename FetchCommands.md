@@ -1,9 +1,11 @@
-Welcome to the marionette wiki!
 
-[Introduction](./Introduction)
-[Hardware](./Hardware)
-[Marionette Shell](./MShell)
-[Fetch: Interaction with Marionette](./FetchInteraction)
-[Fetch Commands](./FetchCommands)
-[FAQ](./FAQ)
+Fetch Commands
+==============
+
+*“Most unfortunately, in the lives of puppets there is always a 'but' that spoils everything.” 
+― Carlo Collodi, Pinocchio*
+
+
+
+
 
