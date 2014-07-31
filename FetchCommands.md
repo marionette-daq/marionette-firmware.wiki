@@ -3,13 +3,34 @@ Fetch Commands
 
 *“An Artificially Intelligent System would be much taller." - Anonymous Product Developer*
 
+![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_cmd.png)
 
-## Introduction
+# Administrative 
 
-Fetch is a set of commands to interact with a Marionette Board. Some commands relate to configuration, reset and information. Most of the commands configure and execute functions in the system.
+## resetpins
+
+## help
+
+## version
+
+# GPIO - General Purpose Input Output Pins
+
+![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_gpio.png)
+
+# ADC - Analog to Digitial Conversion
+
+![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc.png)
+
+# DAC - Digital to Analog Conversion
+
+
+# SPI - Serial Peripheral Interface
+
+
+# I2C
 
 
 
 
-
+[Back To Top](./Home)
 
