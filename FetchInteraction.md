@@ -5,7 +5,7 @@ Marionette Interaction
 
 *Q: What about 'corde'? A: ...*
 
-## Fetch commands are issued through the serial terminal interface
+## Issuing Fetch Commands
 
 Fetch commands are issued through the serial terminal. Each command is terminated by the enter key (or a LF character when issuing automated commands).
 
