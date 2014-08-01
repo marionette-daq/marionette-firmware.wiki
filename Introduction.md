@@ -15,6 +15,5 @@ The target device is an STM32F407 system. This is an ARM Cortex M4 based microco
 
 The code is managed on [Marionette Github Repository](https://github.com/kwilsonpdx/marionette)
 
-[Back To Top](./Home)
-
+[Back To Home](./Home)
 
