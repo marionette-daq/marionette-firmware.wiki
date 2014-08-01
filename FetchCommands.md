@@ -96,7 +96,7 @@ Profiles contain information for:
 
 * Reference Voltage (on Vref+ pin) relative to VSS.
 * Input Pin(s) for conversion. 
-* Analog mode for conversion pins.
+* Analog GPIO mode for conversion pins.
 * Scan settings for multiple pins and DMA modes.
 * Data output format after conversion.
   * For instance: Data may be delivered in raw or converted forms
