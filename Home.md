@@ -3,15 +3,15 @@ Welcome to the Marionette Wiki!
 
   *"Did you have to give it such a creepy name?" -Anonymous*
 
-[Introduction](./Introduction)
+* [Introduction](./Introduction)
 
-[Hardware](./Hardware)
+* [Hardware](./Hardware)
 
-[Marionette Shell](./MShell)
+* [Marionette Shell](./MShell)
 
-[Fetch: Interaction with Marionette](./FetchInteraction)
+* [Fetch: Interaction with Marionette](./FetchInteraction)
 
-[Fetch Commands](./FetchCommands)
+* [Fetch Commands](./FetchCommands)
 
-[FAQ](./FAQ)
+* [FAQ](./FAQ)
 
