@@ -30,7 +30,7 @@ For ADC1 the input connections are currently as follows:
 static const ADC_input ADC1_IN0   = { GPIOA, GPIOA_PIN0 } ;
 static const ADC_input ADC1_IN1   = { GPIOA, GPIOA_PIN1 } ;
 static const ADC_input ADC1_IN2   = { GPIOA, GPIOA_PIN2 } ;
-static const ADC_input ADC1_IN3   = { GPIOA, GPIOA_PIN3 } ;
+//static const ADC_input ADC1_IN3   = { GPIOA, GPIOA_PIN3 } ;     // used for VBUS
 static const ADC_input ADC1_IN4   = { GPIOA, GPIOA_PIN4 } ;
 static const ADC_input ADC1_IN5   = { GPIOA, GPIOA_PIN5 } ;
 static const ADC_input ADC1_IN6   = { GPIOA, GPIOA_PIN6 } ;
