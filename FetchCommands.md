@@ -88,9 +88,43 @@ Set a profile for the peripheral. Profiles include:
 * default: 
    * One pin sampled (ADC1 IN13) for 56 cycles x 10 samples. Average reported.
 
+```
+*p* INFO:  sending	->adc:conf_adc1:profile:default
+*p* INFO:  sending	->adc:conf_adc1:oneshot
+*p* INFO:  sending	->adc:start
+t(ms),ch0-mv
+984600,1425655
+
+*p* INFO:  sending	->adc:conf_adc1:profile:default
+*p* INFO:  sending	->adc:conf_adc1:continuous
+*p* INFO:  sending	->adc:start
+t(ms),ch0-mv
+985403,1424850
+985403,1425655
+985403,1428875
+
+```
+
 * demo: 
    * One pin sampled (ADC1 IN13) for 56 cycles x 4 samples. Average reported.
    * Internal Temperature Value for 144 cycles x 4 samples. Average reported. (C)
+
+
+```
+*p* INFO:  sending	->adc:conf_adc1:profile:demo
+*p* INFO:  sending	->adc:conf_adc1:oneshot
+*p* INFO:  sending	->adc:start
+DEMO:	988708,T(raw): 949	T(C): 24	IN13(raw): 1755	IN13(uV):1412775
+*p* INFO:  sending	->adc:conf_adc1:continuous
+*p* INFO:  sending	->adc:start
+DEMO:	989310,T(raw): 949	T(C): 24	IN13(raw): 1749	IN13(uV):1407945
+DEMO:	989310,T(raw): 948	T(C): 24	IN13(raw): 1755	IN13(uV):1412775
+DEMO:	989310,T(raw): 950	T(C): 24	IN13(raw): 1748	IN13(uV):1407140
+DEMO:	989310,T(raw): 950	T(C): 24	IN13(raw): 1748	IN13(uV):1407140
+DEMO:	989310,T(raw): 950	T(C): 24	IN13(raw): 1759	IN13(uV):1415995
+DEMO:	989311,T(raw): 948	T(C): 24	IN13(raw): 1750	IN13(uV):1408750
+```
+
 
 * PA: 16 Channels - All available channels for Waveshare (This includes Temp, VBAT, VRefInt).
 
@@ -113,6 +147,26 @@ Set a profile for the peripheral. Profiles include:
 | IN16            | Temp          |   56       |   1      |   C       |
 | IN17            | VRefInt       |   56       |   1      |   average       |
 | IN18            | VBattery      |   56       |   1      |   average       |
+
+
+```
+*p* INFO:  sending	->adc:conf_adc1:profile:pa
+*p* INFO:  sending	->adc:conf_adc1:oneshot
+*p* INFO:  sending	->adc:start
+#t(ms),ch0-mV,ch1-mV,ch2-mV,ch4-mV,ch5-mV,ch6-mV,ch7-mV,ch8-mV,ch9-mV,ch10-mV,ch13-mV,ch14-mV,ch15-mV,T(C),VREFINT,VBAT
+992114: 1412775,688275,404915,140875,131215,322805,272090,520030,483805,313145,1392650,758310,1399090,24,1205085,1671180
+
+*p* INFO:  sending	->adc:conf_adc1:continuous
+*p* INFO:  sending	->adc:start
+#t(ms),ch0-mV,ch1-mV,ch2-mV,ch4-mV,ch5-mV,ch6-mV,ch7-mV,ch8-mV,ch9-mV,ch10-mV,ch13-mV,ch14-mV,ch15-mV,T(C),VREFINT,VBAT
+992716: 1422435,1206695,943460,531300,445165,553840,606970,684250,647220,606970,1413580,1203475,1420825,24,1206695,1671985
+992717: 1426460,1290415,1109290,813855,699545,716450,747845,765555,694715,694715,1415995,1263850,1416800,24,1205890,1669570
+992717: 1439340,1300880,1159200,936215,824320,798560,808220,826735,713230,752675,1417605,1270290,1424850,24,1205085,1670375
+
+```
+
+
+
 
 
 * PB: *TBD*
