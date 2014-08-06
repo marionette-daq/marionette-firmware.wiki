@@ -39,6 +39,20 @@ increasingly specific commands...until we can go no farther.
 
 * Print help about the commands available.
 
+### heartbeat_toggle
+
+* Toggles an LED heartbeat display on the device.
+* Currently uses four (4) LEDs as demonstration
+* Discussion needed
+	* Should new commands be added to assign HB pins?
+
+| LED  | PIN  |
+|:----:| :---: |
+| LED1 | PH2 |
+| LED2 | PH3 |
+| LED3 | PI8 |
+| LED4 | PI10 | 
+
 ### version
 
 * Print the version of the firmware installed.
