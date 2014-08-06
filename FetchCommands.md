@@ -85,9 +85,36 @@ Stop a conversion. (see oneshot and continuous)
 
 Set a profile for the peripheral. Profiles include:
 
-* default: One pin sampled (ADC1 IN13)
-* demo: One pin sampled (ADC1 IN13) and the Internal Temperature Value
-* PA: *TBD*
+* default: 
+   * One pin sampled (ADC1 IN13) for 56 cycles x 10 samples. Average reported.
+
+* demo: 
+   * One pin sampled (ADC1 IN13) for 56 cycles x 4 samples. Average reported.
+   * Internal Temperature Value for 144 cycles x 4 samples. Average reported. (C)
+
+* PA: 16 Channels - All available channels for Waveshare (This includes Temp, VBAT, VRefInt).
+
+
+| Channel         | Pin           | Cycles   |   Samples | Report |
+| :-------------: |:-------------:|:--------:|:--------:|:--------:|
+| IN0             | gpioA pin0    |   56       |   1      |   average       |
+| IN1             | gpioA pin1    |   56       |   1      |   average       |
+| IN2             | gpioA pin2    |   56       |   1      |   average       |
+| IN4             | gpioA pin4    |   56       |   1      |   average       |
+| IN5             | gpioA pin5    |   56       |   1      |   average       |
+| IN6             | gpioA pin6    |   56       |   1      |   average       |
+| IN7             | gpioA pin7    |   56       |   1      |   average       |
+| IN8             | gpioB pin0    |   56       |   1      |   average       |
+| IN9             | gpioB pin9    |   56       |   1      |   average       |
+| IN10            | gpioC pin0    |   56       |   1      |   average       |
+| IN13            | gpioC pin3    |   56       |   1      |   average       |
+| IN14            | gpioC pin4    |   56       |   1      |   average       |
+| IN15            | gpioC pin5    |   56       |   1      |   average       |
+| IN16            | Temp          |   56       |   1      |   C       |
+| IN17            | VRefInt       |   56       |   1      |   average       |
+| IN18            | VBattery      |   56       |   1      |   average       |
+
+
 * PB: *TBD*
 
 Profiles simplify configuration of complex peripherals like the ADC. It also helps to consistently configure a base setting.
