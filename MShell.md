@@ -107,14 +107,14 @@ Output data will follow these formats:
 #### ADC Default Profile Example
 
 ```
-T:time:147346:adc1-default
+mS:time:147346:adc1-default
 uV:adc:1428875:adc1-default
 ```
 
 #### ADC PA Profile Example
 
 ```
-T:time:154572:adc1-pa
+mS:time:154572:adc1-pa
 uV:adc:1436120,1298465,1168860,1049720,947485,879060,870205,854105,766360,738990,1402310,1255800,1420020,24,1214745,1666350:adc1-pa
 ```
 
