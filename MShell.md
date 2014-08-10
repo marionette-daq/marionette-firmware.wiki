@@ -54,6 +54,70 @@ There is no echo of user characters by default when the shell begins.
 
 The prompt ("->") is on by default.
 
+## Report Output Formats
+
+### Output Letter Codes
+
+| Message Type| Letter Code | Notes   |
+|:-----------:|:-----------:|:-------:|
+| INFO        |  "I"        | Information |
+| ERROR       |  "E"        | Error |
+| DEBUG       |  "?"        | Development Debug |
+| ADC         |  "uV"       | ADC microVolts  |
+| LOGIC       |  "L"        | Logic Level |
+| VOLTS       |  "V"        | Volts |
+| TIME        |  "mS"       | Time in milliseconds |
+| HDATA       |  "XD"       | Hex Data |
+| DDATA       |  "DD"       | Decimal Data |
+| COMMENT     |  "#"        | Comment Line |
+| MISC        |  "Q"        | No Catagory |
+
+### Message Formats
+
+Message output will follow this format:
+
+```
+"type":"description":"value":"additional human readable comments"
+
+```
+
+#### GPIO Get Output Example
+
+```
+m > gpio:get:porth:pin2
+L:logic:1:Pad read
+```
+
+#### Version Output Example
+
+```
+m > version
+I:Firmware Version:git-d7ddc19
+I:Hardware Version:0x1FFF7A18-0x1FFF7A14-0x1FFF7A10
+```
+### Data Formats
+
+Output data will follow these formats:
+
+```
+"type":"description":"value":"comment/units/human readable information"
+
+"type":"description":"value,value,value,value":"comment/units/human readable information"
+```
+#### ADC Default Profile Example
+
+```
+T:time:147346:adc1-default
+uV:adc:1428875:adc1-default
+```
+
+#### ADC PA Profile Example
+
+```
+T:time:154572:adc1-pa
+uV:adc:1436120,1298465,1168860,1049720,947485,879060,870205,854105,766360,738990,1402310,1255800,1420020,24,1214745,1666350:adc1-pa
+```
+
 ### Brief list of in Marionette Shell commands available
 
 #### +help 
