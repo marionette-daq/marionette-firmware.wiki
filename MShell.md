@@ -70,7 +70,8 @@ The prompt ("->") is on by default.
 | HDATA       |  "XD"       | Hex Data |
 | DDATA       |  "DD"       | Decimal Data |
 | COMMENT     |  "#"        | Comment Line |
-| MISC        |  "Q"        | No Catagory |
+| QUERYPIN    |  "QP"       | Query Pin Function |
+| MISC        |  "G"        | No Catagory |
 
 ### Message Formats
 

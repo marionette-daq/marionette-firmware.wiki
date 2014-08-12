@@ -75,6 +75,10 @@ Set the value of the pin {0,1}. This will write the output buffer to HIGH (0b1).
 
 Clear the output buffer -- That is a LOW (0b0) will be written to the output buffer.
 
+### query
+
+Report how pin is assigned.
+
 ### configure
 
 Configure the buffer. Output, input and gain settings.
