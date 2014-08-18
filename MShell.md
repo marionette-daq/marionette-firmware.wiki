@@ -56,23 +56,6 @@ The prompt ("->") is on by default.
 
 ## Report Output Formats
 
-### Output Letter Codes
-
-| Message Type| Letter Code | Notes   |
-|:-----------:|:-----------:|:-------:|
-| INFO        |  "I"        | Information |
-| ERROR       |  "E"        | Error |
-| DEBUG       |  "?"        | Development Debug |
-| ADC         |  "uV"       | ADC microVolts  |
-| LOGIC       |  "L"        | Logic Level |
-| VOLTS       |  "V"        | Volts |
-| TIME        |  "mS"       | Time in milliseconds |
-| HDATA       |  "XD"       | Hex Data |
-| DDATA       |  "DD"       | Decimal Data |
-| COMMENT     |  "#"        | Comment Line |
-| QUERYPIN    |  "QP"       | Query Pin Function |
-| MISC        |  "G"        | No Catagory |
-
 ### Message Formats
 
 Message output will follow this format:
@@ -85,17 +68,18 @@ Message output will follow this format:
 #### GPIO Get Output Example
 
 ```
-m > gpio:get:porth:pin2
-L:logic:1:Pad read
+gpio:get:porth:pin2
+U8:logic:1
 ```
 
 #### Version Output Example
 
 ```
 m > version
-I:Firmware Version:git-d7ddc19
-I:Hardware Version:0x1FFF7A18-0x1FFF7A14-0x1FFF7A10
+S:firmware_version:git-1c2b159
+H32:chip_id:1FFF7A10,1FFF7A14,1FFF7A18
 ```
+
 ### Data Formats
 
 Output data will follow these formats:
@@ -108,15 +92,17 @@ Output data will follow these formats:
 #### ADC Default Profile Example
 
 ```
-mS:time:147346:adc1-default
-uV:adc:1428875:adc1-default
+adc:start
+U32:time:66091
+U32:adc:1428875
 ```
 
 #### ADC PA Profile Example
 
 ```
-mS:time:154572:adc1-pa
-uV:adc:1436120,1298465,1168860,1049720,947485,879060,870205,854105,766360,738990,1402310,1255800,1420020,24,1214745,1666350:adc1-pa
+adc:start
+U32:time:75153
+U32:adc:1410360,707595,429870,156170,143290,342125,299460,543375,508760,342125,1397480,775215,1410360,24,1206695,1670375
 ```
 
 ### Brief list of in Marionette Shell commands available
