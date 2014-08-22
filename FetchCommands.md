@@ -106,8 +106,6 @@ Set a profile for the peripheral. Profiles include:
 * default: 
    * One pin sampled (ADC1 IN13) for 56 cycles x 10 samples. Average reported.
 
-*p* INFO:  sending	->adc:conf_adc1:profile:pa
-
 * PA: 16 Channels - All available channels for Waveshare (This includes Temp, VBAT, VRefInt).
 
 | Channel         | Pin           | Cycles   |   Samples | Report |
