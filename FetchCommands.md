@@ -205,30 +205,29 @@ DAC Channel connection are shared with ADC.
 | CH2             | gpioA pin5    |
 
 ### start
-	Start a DAC conversion (enable outputs).
+* Start a DAC conversion (enable outputs).
 
 ### stop
-	Stop the DAC conversion. 
+* Stop the DAC conversion. 
 
 ### release
-	Stop the DAC conversion and release the assigned pins to their default mode.
+* Stop the DAC conversion and release the assigned pins to their default mode.
 
 ### reset
-	Reset the DAC to default values and vref_mv.
+* Reset the DAC to default values and vref_mv.
 
 ### vref_mv
-	Set the vref_mv. 
+* Set the vref_mv. 
 
 ### conf_ch1
-	Configure Channel 1 of the DAC
+* Configure Channel 1 of the DAC
 
 ### conf_ch2
-	Configure Channel 2 of the DAC
+* Configure Channel 2 of the DAC
 
 #### dc_mv
-	Minimum setting is 0, negative values will fail.
-	Maimum  setting is vref_mv, a setting greater than this will be output vref_mv.
-
+* Minimum setting is 0, negative values will fail.
+  * Maximum  setting is vref_mv, a setting greater than this will be output vref_mv.
 
 ## SPI - Serial Peripheral Interface
 
