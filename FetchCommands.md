@@ -171,7 +171,7 @@ Begin a new conversion as soon as previous conversion has completed and the outp
 
 Reset the ADC to the default profile.
 
-### default, demo, PA, PB
+### default, PA, PB
 
 Available profiles to be documented ... Thu 31 July 2014 16:38:12 (PDT)
 
@@ -181,15 +181,54 @@ mV - Value in millivolts of Vref+. This is set by external circuitry and used to
 
 ### Example vref_mv
 
-![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_vref.png)
+![Fetch ADC vref_mv Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_vref.png)
 
 ### Example profile
 
-![Fetch Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_profile.png)
+![Fetch ADC Profile Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_adc_example_profile.png)
 
 ## DAC - Digital to Analog Conversion
 
-* Not yet available Thu 31 July 2014 16:40:49 (PDT)
+![Fetch DAC_Command](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_dac.png)
+
+![Fetch DAC Example](https://github.com/kwilsonpdx/marionette/blob/master/Doc/fetch_dac_example_vref_mv.png)
+
+### Notes
+
+DAC Channel connection are shared with ADC.
+
+#### Pin Connections
+
+| Channel         | Pin           |
+| :-------------: |:-------------:|
+| CH1             | gpioA pin4    |
+| CH2             | gpioA pin5    |
+
+### start
+	Start a DAC conversion (enable outputs).
+
+### stop
+	Stop the DAC conversion. 
+
+### release
+	Stop the DAC conversion and release the assigned pins to their default mode.
+
+### reset
+	Reset the DAC to default values and vref_mv.
+
+### vref_mv
+	Set the vref_mv. 
+
+### conf_ch1
+	Configure Channel 1 of the DAC
+
+### conf_ch2
+	Configure Channel 2 of the DAC
+
+#### dc_mv
+	Minimum setting is 0, negative values will fail.
+	Maimum  setting is vref_mv, a setting greater than this will be output vref_mv.
+
 
 ## SPI - Serial Peripheral Interface
 
