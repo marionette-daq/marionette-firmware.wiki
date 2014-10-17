@@ -20,7 +20,7 @@ In general the Marionette Serial terminal is found as a /dev/ttyACMx where x={0.
 
 ### Automated
 
-In the source tree there are some Python scripts for testing which also demonstrate one method of automated interaction. For an example, please see [Python Demo](https://github.com/kwilsonpdx/marionette/blob/master/test/devtest/DUT-demo.py).
+Libraries for various languages can be created to provide an API to the Marionette shell.  This allows for scripting of tests or user front ends utilizing Marionette.  Currently a Python library is provided that handles the serial communication and provides a wrapper for all the fetch commands.
 
 ## Fetch commands are the default 
 
@@ -46,64 +46,32 @@ To turn the prompt back on type:
 +prompt
 ```
 
-## No echo of characters by default
+## Echoing of characters is enabled by default
 
-There is no echo of user characters by default when the shell begins.
+To simplify using a serial terminal with Marionette echoing of characters are enabled by default.  Automated scripts will initially need to send the '+noecho' command to disable this.  The python library does this automatically when opened.
 
 ## Prompt is on by default
 
-The prompt ("->") is on by default.
+The prompt ("m>") is on by default.  Automated scripts will likely disable this to simplify parsing of lines.  The python library does this automatically when opened.
 
 ## Report Output Formats
 
 ### Message Formats
 
-Message output will follow this format:
+All command responses start with a 'BEGIN' string on a line by it self.  At the end of a command response a 'END:OK' or 'END:ERROR' will be returned to indicate success or failure.  This framing simplifies parsing of return values and indicates when a command is complete.
+
+#### GPIO Read Output Example
 
 ```
-"type":"description":"value":"additional human readable comments"
-
-```
-
-#### GPIO Get Output Example
-
-```
-gpio:get:porth:pin2
-U8:logic:1
-```
-
-#### Version Output Example
-
-```
-m > version
-S:firmware_version:git-1c2b159
-H32:chip_id:1FFF7A10,1FFF7A14,1FFF7A18
+m> gpio.read(porth,pin2)
+BEGIN
+U8:state:1
+END:OK
 ```
 
 ### Data Formats
 
-Output data will follow these formats:
-
-```
-"type":"description":"value":"comment/units/human readable information"
-
-"type":"description":"value,value,value,value":"comment/units/human readable information"
-```
-#### ADC Default Profile Example
-
-```
-adc:start
-U32:time:66091
-U32:adc:1428875
-```
-
-#### ADC PA Profile Example
-
-```
-adc:start
-U32:time:75153
-U32:adc:1410360,707595,429870,156170,143290,342125,299460,543375,508760,342125,1397480,775215,1410360,24,1206695,1670375
-```
+All output lines will be a colon separated list of arguments.  The first argument is the type specifier that indicates what type of data the response line is.  The remaining arguments may vary depending on the type of response.  Most responses fall into two types: returning name value pairs or returning a status message (error, debug, etc.).  
 
 ### Brief list of in Marionette Shell commands available
 
