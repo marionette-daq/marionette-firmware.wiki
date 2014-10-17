@@ -125,19 +125,19 @@ Number of system ticks since reboot. This is also used for timestamps.
 
 #### +prompt 
 
-Turn the prompt on.
+Turn the prompt on. (default)
 
 #### +noprompt 
 
 Turn the prompt off.
 
-#### +toggle_echo 
+#### +echo
 
-Toggle the echo of characters in the shell. Characters are not echoed by default.
+Enable echoing of characters in the shell. (default)
 
-#### +version 
+#### +noecho
 
-Show the version information for this system.
+Disable echoing of characters in the shell.
 
 #### +mem 
 
