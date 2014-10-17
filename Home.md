@@ -6,6 +6,7 @@ Welcome to the Marionette Wiki!
 * [Introduction](./Introduction)
 
 * [Hardware](./Hardware)
+  * [Pin Reference](./PinReference)
 
 * [Marionette Shell](./MShell)
 
