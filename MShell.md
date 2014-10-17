@@ -46,7 +46,7 @@ To turn the prompt back on type:
 +prompt
 ```
 
-## Echoing of characters is enabled by default
+## Echoing of characters is on by default
 
 To simplify using a serial terminal with Marionette echoing of characters are enabled by default.  Automated scripts will initially need to send the '+noecho' command to disable this.  The python library does this automatically when opened.
 
