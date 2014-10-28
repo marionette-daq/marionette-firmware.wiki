@@ -50,7 +50,7 @@ All pins that are not restricted can be used as a general purpose GPIO pin.
 
 ## Pin Allocation Table
 
-Note: UART are pins available to the Chibios 2.6 UART driver, SERIAL are pins available to the Chibios 2.6 Serial driver
+Note: UART are pins available to the Chibios 2.6 UART driver, SERIAL are pins available to the Chibios 2.6 Serial driver.  These are not implemented yet in Marionette.
 
 PIN  | RESERVED      | ADC_1  | ADC_2  | ADC_3  | DAC  | SPI    | I2C   | CAN  | UART  | SERIAL
 ---- | ----          | ----   | ----   | ----   | ---- | ----   | ----  | ---- | ----  | ----
