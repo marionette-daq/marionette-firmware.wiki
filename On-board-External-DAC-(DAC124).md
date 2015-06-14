@@ -1,4 +1,4 @@
-#Usage
+##Usage
 The DAC124.c file is a module used by fetch_dac.c to control the external 4 channel dac with SPI. The IC used is a Texas Instruments [DAC124S085](http://www.ti.com/lit/ds/symlink/dac124s085.pdf)
 The goal was to make minimal alterations to fetch_dac.c and make the operation of the external dac
 invisible to the end user. DAC124 is hard coded to use SPI3 and cannot be used when the SDIO card is in
@@ -23,7 +23,7 @@ use, the output type, and the data to transfer. The channel and output type are 
 with the data into a transmission variable then written to the chip.
 The dac124_reset_cmd does not require any parameters. Its only purpose is to power down all outputs
 from the external dac.
-#Updates for Future Revisions
+##Updates for Future Revisions
 
 If the dac124 chip has been configured and outputs have been written it will not reset if the marionette
 board is reset via software or the reset button. As it is powered by V CC , the registers on the dac124 will
