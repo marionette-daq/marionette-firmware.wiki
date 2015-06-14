@@ -1,6 +1,6 @@
 #Usage
-The DAC124.c file is a module used by fetch_dac.c to control the external 4 channel dac with SPI. The
-goal was to make minimal alterations to fetch_dac.c and make the operation of the external dac
+The DAC124.c file is a module used by fetch_dac.c to control the external 4 channel dac with SPI. The IC used is a Texas Instruments [DAC124S085](http://www.ti.com/lit/ds/symlink/dac124s085.pdf)
+The goal was to make minimal alterations to fetch_dac.c and make the operation of the external dac
 invisible to the end user. DAC124 is hard coded to use SPI3 and cannot be used when the SDIO card is in
 use as they share the same pins. The dac124.c code has three functions:
 * dac124_config_cmd
